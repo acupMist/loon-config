@@ -1,6 +1,6 @@
-# 规则仓库说明
+# Loon 配置说明
 
-本仓库集中托管远程分流规则与配套插件，本地 `[Rule]` 仅保留国内地址兜底与最终兜底两条规则，其余业务规则全部按严格加载顺序订阅，避免规则冲突、冗余与互相覆盖。
+本仓库集中托管远程分流规则、插件和脚本。本地 `[Rule]` 仅保留国内地址兜底与最终兜底两条规则，其余业务规则全部按严格加载顺序订阅，避免规则冲突、冗余与互相覆盖。
 
 ## 匹配顺序与优化原则
 
@@ -13,7 +13,7 @@
 
 ## 本仓库远程规则一览
 
-根路径：`https://raw.githubusercontent.com/acupMist/loon-rules/main/`
+根路径：`https://raw.githubusercontent.com/acupMist/loon-config/main/`
 
 | 文件 | 中文说明标签 | 用途 | 建议策略 | 关键顺序约束 |
 |---|---|---|---|---|
@@ -70,5 +70,6 @@ FINAL,🐟 漏网之鱼
 | `plugins/genshin-luna.plugin` | 米游社原神每日签到 |
 | `plugins/cdtft-ad.plugin` | 天府通去广告（弹窗、浮窗、首页广告与福利推荐、乘车码页滚动广告、财富菜单与资讯、优惠券角标；不拦乘车码） |
 | `plugins/youtubemusic.plugin` | 油管音乐去片头广告（不解密视频流；脚本地址引用上游项目） |
+| `plugins/moyu-homepage.plugin` | 墨鱼手记首页一键添加。不接管 `script.hub` 转换，转换仍用官方 Script Hub |
 
 天府通插件脚本地址需固定到具体提交哈希，改动脚本后须重新更新哈希以避开内容分发缓存。
