@@ -157,3 +157,18 @@ DOMAIN-SUFFIX,chinapay.com
 DOMAIN-SUFFIX,nucc.com
 DOMAIN-SUFFIX,netunion.com
 DOMAIN-SUFFIX,cfca.com.cn
+
+# --- 移动即时通讯与推送服务（保障银海通等登录直连） ---
+DOMAIN-SUFFIX,rongcloud.cn
+DOMAIN-SUFFIX,rongcloud.net
+DOMAIN-SUFFIX,ronghub.com
+DOMAIN-SUFFIX,netease.im
+DOMAIN-SUFFIX,easemob.com
+DOMAIN-SUFFIX,im.qcloud.com
+DOMAIN-SUFFIX,tim.qq.com
+DOMAIN-SUFFIX,getui.com
+DOMAIN-SUFFIX,igexin.com
+DOMAIN-SUFFIX,jpush.cn
+DOMAIN-SUFFIX,jiguang.cn
+DOMAIN-SUFFIX,umeng.com
+DOMAIN-SUFFIX,umengcloud.com

@@ -1,6 +1,7 @@
 # 规则说明：银海办公相关域名分流
 # 建议策略：银海域名（须排在中国大陆域名全量规则之前，内网地址段依靠本机直连与虚拟网卡旁路）
 
+DOMAIN-SUFFIX,yht.com
 DOMAIN-SUFFIX,yinhai.com
 DOMAIN-SUFFIX,yinhaiyun.com
 DOMAIN-SUFFIX,yinhaisoft.com
