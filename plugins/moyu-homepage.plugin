@@ -1,0 +1,19 @@
+#!name=墨鱼手记页一键添加插件
+#!desc=仅保留手记网页变身。script.hub 转换交给官方 Script Hub，避免重复解析。
+#!author=@ddgksf2013 @小白脸 @xream @keywos @ckyb
+#!tag=工具
+#!icon=https://avatars.githubusercontent.com/u/116851128?v=4
+#!homepage=https://ddgksf2013.top
+#!openurl=https://ddgksf2013.top
+
+[General]
+force-http-engine-hosts = script.hub, *.script.hub
+
+[Rule]
+AND, ((DOMAIN-SUFFIX, ddgksf2013.top), (PROTOCOL, QUIC)), REJECT-NO-DROP
+
+[Script]
+http-response ^https?:\/\/ddgksf2013.top\/$ script-path=https://ddgksf2013.top/scripts/web.loon.js, timeout=300, tag=网页变身
+
+[MITM]
+hostname = ddgksf2013.top
