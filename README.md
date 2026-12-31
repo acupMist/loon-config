@@ -71,6 +71,6 @@ FINAL,🐟 漏网之鱼
 | `plugins/cdtft-ad.plugin` | 天府通去广告（弹窗、浮窗、首页广告与福利推荐、乘车码页滚动广告、财富菜单与资讯、优惠券角标；不拦乘车码） |
 | `plugins/youtubemusic.plugin` | 油管音乐去片头广告（不解密视频流；脚本地址引用上游项目） |
 | `plugins/moyu-homepage.plugin` | 墨鱼手记首页一键添加。不接管 `script.hub` 转换，转换仍用官方 Script Hub |
-| `plugins/TikTok-JP.plugin` | TikTok 日本区域解锁（免拔卡），覆写 `_region` / `mcc_mnc` 并 MITM `*.tiktokv.com` 等接口域名；规则显式指向 `日本自动`，源自 Semporia/TikTok-Unlock |
+| `plugins/TikTok-JP.plugin` | TikTok 日本区域解锁（免拔卡），覆写 `_region` / `mcc_mnc` 并 MITM `*.tiktokv.com` 等接口域名；规则统一指向策略组 `TikTok`（配置内需存在该组，切节点在组内切换），源自 Semporia/TikTok-Unlock |
 
 天府通插件脚本地址需固定到具体提交哈希，改动脚本后须重新更新哈希以避开内容分发缓存。
