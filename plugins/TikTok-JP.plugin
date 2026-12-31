@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,tiktokcdn.com,日本自动
 DOMAIN-SUFFIX,tiktokv.com,日本自动
 DOMAIN-KEYWORD,-tiktokcdn-com,日本自动
 USER-AGENT,tiktok*,日本自动
+USER-AGENT,TikTok*,日本自动
 
 [URL Rewrite]
 (?<=_region=)CN(?=&) JP 307
